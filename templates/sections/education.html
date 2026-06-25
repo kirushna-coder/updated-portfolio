@@ -1,0 +1,103 @@
+<section class="page" id="education" aria-label="Education and Achievements">
+  <div class="inner">
+
+    <!-- Header -->
+    <div class="section-header">
+      <div class="section-label">Academic Journey</div>
+      <h2 class="section-title">Education & Achievements</h2>
+      <p class="section-subtitle">
+        My academic background and notable accomplishments throughout my learning journey.
+      </p>
+    </div>
+
+    <!-- Achievement badges row -->
+    <div class="achievementRow" aria-label="Key achievements">
+      {% for ach in achievements %}
+      <div class="achievementBadge" style="--badge-color: {{ ach.color }};">
+        <div class="badgeIcon" aria-hidden="true">
+          <i data-lucide="{{ ach.icon }}"></i>
+        </div>
+        <div class="badgeInfo">
+          <span class="badgeLabel">{{ ach.label }}</span>
+          <span class="badgeValue">{{ ach.value }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Education cards -->
+    <div class="eduGrid">
+      {% for edu in education_data %}
+      <article class="eduCard" style="--card-gradient: {{ edu.gradient }};">
+        <div class="eduCardBar" aria-hidden="true"></div>
+
+        <div class="eduCardHeader">
+          <div class="eduIconWrap" aria-hidden="true">
+            <i data-lucide="{{ edu.icon }}"></i>
+          </div>
+          <div class="eduMeta">
+            <span class="eduPeriod">
+              <i data-lucide="calendar"></i>
+              {{ edu.period }}
+            </span>
+            <span class="eduYear">{{ edu.year }}</span>
+          </div>
+        </div>
+
+        <h3 class="eduDegree">{{ edu.degree }}</h3>
+
+        <div class="eduSchool">
+          <i data-lucide="map-pin"></i>
+          <span>{{ edu.school }}, {{ edu.location }}</span>
+        </div>
+
+        <div class="eduGpa">
+          <span class="gpaLabel">GPA</span>
+          <span class="gpaValue">{{ edu.gpa }}</span>
+        </div>
+
+        <ul class="eduHighlights">
+          {% for h in edu.highlights %}
+          <li class="eduHighlightItem">
+            <span class="highlightDot" aria-hidden="true"></span>
+            {{ h }}
+          </li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div><!-- /.eduGrid -->
+
+    <!-- Certifications -->
+    <div class="certSection">
+      <h3 class="certTitle">
+        <i data-lucide="award"></i>
+        <span>Professional Certifications</span>
+      </h3>
+      <div class="certGrid">
+
+        <div class="certCard">
+          <div class="certIcon">
+            <i data-lucide="award" style="width:18px;height:18px;"></i>
+          </div>
+          <div>
+            <strong>OCI AI Foundations & Associate</strong>
+            <p>Oracle Naan Mudhalvan Tracks</p>
+          </div>
+        </div>
+
+        <div class="certCard">
+          <div class="certIcon" style="background:rgba(96,165,250,0.15);border-color:rgba(96,165,250,0.3);">
+            <i data-lucide="award" style="color:var(--blue);width:18px;height:18px;"></i>
+          </div>
+          <div>
+            <strong>Tata Data Visualisation</strong>
+            <p>Industrial Visualisation Structures</p>
+          </div>
+        </div>
+
+      </div><!-- /.certGrid -->
+    </div><!-- /.certSection -->
+
+  </div><!-- /.inner -->
+</section>

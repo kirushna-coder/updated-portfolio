@@ -1,0 +1,42 @@
+<section class="page" id="skills" aria-label="Technical Skills">
+  <div class="inner">
+
+    <!-- Header -->
+    <div class="section-header">
+      <div class="section-label">Expertise</div>
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="section-subtitle">
+        My core competencies spanning data science, AI, programming, and software engineering.
+      </p>
+    </div>
+
+    <!-- Skills grid -->
+    <div class="skillsGrid">
+      {% for skill in skills %}
+      <article class="skillCard" style="--skill-color: {{ skill.color }};"
+               aria-label="{{ skill.name }} — {{ skill.level }}% proficiency">
+        <div class="skillIconArea" aria-hidden="true">
+          <div class="skillIconWrap">
+            <i data-lucide="{{ skill.iconName }}"></i>
+          </div>
+        </div>
+        <div class="skillCardBody">
+          <span class="skillCategoryLabel">{{ skill.category }}</span>
+          <h3 class="skillNameText">{{ skill.name }}</h3>
+        </div>
+        <div class="skillCardFooter">
+          <div class="skillProgressInfo">
+            <span class="skillProgressLabel">Proficiency</span>
+            <span class="skillProgressPct">{{ skill.level }}%</span>
+          </div>
+          <div class="skillBarTrack" role="progressbar"
+               aria-valuenow="{{ skill.level }}" aria-valuemin="0" aria-valuemax="100">
+            <div class="skillBarFill" style="width: {{ skill.level }}%;"></div>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div><!-- /.skillsGrid -->
+
+  </div><!-- /.inner -->
+</section>

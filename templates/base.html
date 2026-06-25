@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Kirushna Kanth — AI & Data Science Professional and Full-Stack Developer" />
+  <meta name="keywords" content="Kirushna Kanth, AI, Data Science, Python, Machine Learning, Full Stack Developer, Portfolio" />
+  <meta name="author" content="Kirushna Kanth" />
+  <meta property="og:title" content="Kirushna Kanth | AI & Data Science Portfolio" />
+  <meta property="og:description" content="Forward-thinking AI engineer building intelligent software architectures, data pipelines, and modern web systems." />
+  <meta property="og:type" content="website" />
+  <title>Kirushna Kanth | AI & Data Science Professional</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}" />
+
+  <!-- Lucide icons (deferred) -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="app-header" role="banner">
+      <div class="header-brand">
+        <div class="header-logo">Portfolio</div>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ── Page content ── -->
+    <main class="page-viewport" id="main-content" role="main">
+      {% block content %}{% endblock %}
+    </main>
+
+  </div><!-- /.app-shell -->
+</body>
+</html>
