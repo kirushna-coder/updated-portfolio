@@ -28,7 +28,8 @@
       {% for project in projects_data %}
       <article class="projectCard"
                data-category="{{ project.category }}"
-               style="animation-delay: {{ loop.index0 * 0.06 }}s;">
+               style="animation-delay: {{ loop.index0 * 0.06 }}s;"
+               data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
 
         <!-- Thumbnail -->
         <div class="projectThumb">

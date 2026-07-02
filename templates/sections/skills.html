@@ -14,7 +14,8 @@
     <div class="skillsGrid">
       {% for skill in skills %}
       <article class="skillCard" style="--skill-color: {{ skill.color }};"
-               aria-label="{{ skill.name }} — {{ skill.level }}% proficiency">
+               aria-label="{{ skill.name }} — {{ skill.level }}% proficiency"
+               data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
         <div class="skillIconArea" aria-hidden="true">
           <div class="skillIconWrap">
             <i data-lucide="{{ skill.iconName }}"></i>

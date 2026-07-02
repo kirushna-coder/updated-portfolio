@@ -13,7 +13,7 @@
     <!-- Achievement badges row -->
     <div class="achievementRow" aria-label="Key achievements">
       {% for ach in achievements %}
-      <div class="achievementBadge" style="--badge-color: {{ ach.color }};">
+      <div class="achievementBadge" style="--badge-color: {{ ach.color }};" data-tilt data-tilt-max="10" data-tilt-speed="400">
         <div class="badgeIcon" aria-hidden="true">
           <i data-lucide="{{ ach.icon }}"></i>
         </div>
@@ -28,7 +28,7 @@
     <!-- Education cards -->
     <div class="eduGrid">
       {% for edu in education_data %}
-      <article class="eduCard" style="--card-gradient: {{ edu.gradient }};">
+      <article class="eduCard" style="--card-gradient: {{ edu.gradient }};" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.1">
         <div class="eduCardBar" aria-hidden="true"></div>
 
         <div class="eduCardHeader">
@@ -76,7 +76,7 @@
       </h3>
       <div class="certGrid">
 
-        <div class="certCard">
+        <div class="certCard" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
           <div class="certIcon">
             <i data-lucide="award" style="width:18px;height:18px;"></i>
           </div>
@@ -86,7 +86,7 @@
           </div>
         </div>
 
-        <div class="certCard">
+        <div class="certCard" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.2">
           <div class="certIcon" style="background:rgba(96,165,250,0.15);border-color:rgba(96,165,250,0.3);">
             <i data-lucide="award" style="color:var(--blue);width:18px;height:18px;"></i>
           </div>
